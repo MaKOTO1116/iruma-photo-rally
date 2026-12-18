@@ -11557,7 +11557,7 @@
 							letterSpacing: "-0.01em",
 							filter: "drop-shadow(0 2px 16px rgba(106,61,232,0.5))"
 						},
-						children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("ruby", { children: ["八重滝", /* @__PURE__ */ (0, import_jsx_runtime.jsx)("rt", { style: { fontSize: "0.4em" }, children: "やえだき" })] })
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("ruby", { children: ["入間", /* @__PURE__ */ (0, import_jsx_runtime.jsx)("rt", { style: { fontSize: "0.4em" }, children: "いるま" })] })
 					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 						className: "font-black leading-none",
 						style: {
