@@ -11608,14 +11608,14 @@
 		{
 			step: "01",
 			emoji: "🏞️",
-			title: "<ruby>八重滝<rt>やえだき</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れる",
-			body: "<ruby>島根県<rt>しまねけん</rt></ruby><ruby>雲南市<rt>うんなんし</rt></ruby><ruby>掛合町<rt>かけやちょう</rt></ruby><ruby>入間<rt>いるま</rt></ruby>にある「<ruby>八重滝<rt>やえだき</rt></ruby>」へ。<ruby>美<rt>うつく</rt></ruby>しい<ruby>自然<rt>しぜん</rt></ruby>に<ruby>癒<rt>いや</rt></ruby>されながら<ruby>散策<rt>さんさく</rt></ruby>しましょう！"
+			title: "<ruby>入間<rt>いるま</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れる",
+			body: "<ruby>島根県<rt>しまねけん</rt></ruby><ruby>雲南市<rt>うんなんし</rt></ruby><ruby>掛合町<rt>かけやちょう</rt></ruby><ruby>入間<rt>いるま</rt></ruby>の<ruby>自然<rt>しぜん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>へ。<ruby>美<rt>うつく</rt></ruby>しい<ruby>自然<rt>しぜん</rt></ruby>に<ruby>癒<rt>いや</rt></ruby>されながら<ruby>散策<rt>さんさく</rt></ruby>しましょう！"
 		},
 		{
 			step: "02",
 			emoji: "📸",
 			title: "<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>る",
-			body: "<ruby>滝<rt>たき</rt></ruby>、<ruby>清流<rt>せいりゅう</rt></ruby>、<ruby>紅葉<rt>こうよう</rt></ruby>…お<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>りの1<ruby>枚<rt>まい</rt></ruby>を<ruby>撮影<rt>さつえい</rt></ruby>！あなたならではの<ruby>視点<rt>してん</rt></ruby>で<ruby>八重滝<rt>やえだき</rt></ruby>を<ruby>切<rt>き</rt></ruby>り<ruby>取<rt>と</rt></ruby>ろう。"
+			body: "<ruby>滝<rt>たき</rt></ruby>、<ruby>清流<rt>せいりゅう</rt></ruby>、<ruby>紅葉<rt>こうよう</rt></ruby>…お<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>りの1<ruby>枚<rt>まい</rt></ruby>を<ruby>撮影<rt>さつえい</rt></ruby>！あなたならではの<ruby>視点<rt>してん</rt></ruby>で<ruby>入間<rt>いるま</rt></ruby>を<ruby>切<rt>き</rt></ruby>り<ruby>取<rt>と</rt></ruby>ろう。"
 		},
 		{
 			step: "03",
@@ -11652,7 +11652,7 @@
 					}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
 						className: "text-gray-600 font-bold mt-2 text-sm",
-						dangerouslySetInnerHTML: { __html: "<ruby>八重滝<rt>やえだき</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>をInstagramに<ruby>投稿<rt>とうこう</rt></ruby>するだけで<br><ruby>応募完了<rt>おうぼかんりょう</rt></ruby>！<ruby>抽選<rt>ちゅうせん</rt></ruby>で<ruby>素敵<rt>すてき</rt></ruby>な<ruby>賞品<rt>しょうひん</rt></ruby>が<ruby>当<rt>あ</rt></ruby>たります✨" }
+						dangerouslySetInnerHTML: { __html: "<ruby>入間<rt>いるま</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>をInstagramに<ruby>投稿<rt>とうこう</rt></ruby>するだけで<br><ruby>応募完了<rt>おうぼかんりょう</rt></ruby>！<ruby>抽選<rt>ちゅうせん</rt></ruby>で<ruby>素敵<rt>すてき</rt></ruby>な<ruby>賞品<rt>しょうひん</rt></ruby>が<ruby>当<rt>あ</rt></ruby>たります✨" }
 					})
 					]
 				}),
@@ -11846,7 +11846,7 @@
 							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 								className: "text-xs font-black px-3 py-1 rounded-full text-white",
 								style: { background: "linear-gradient(135deg, #FF6B35, #E84545)" },
-								dangerouslySetInnerHTML: { __html: "📍 <ruby>八重滝<rt>やえだき</rt></ruby>" }
+								dangerouslySetInnerHTML: { __html: "📍 <ruby>入間<rt>いるま</rt></ruby>" }
 							})
 						})
 						]
