@@ -11573,7 +11573,7 @@
 				}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
 					className: "text-white/90 font-bold text-base max-w-xs leading-relaxed",
-					dangerouslySetInnerHTML: { __html: "<ruby>美<rt>うつく</rt></ruby>しい<ruby>八重滝<rt>やえだき</rt></ruby>を<ruby>写真<rt>しゃしん</rt></ruby>に<ruby>撮<rt>と</rt></ruby>って<br>インスタグラムに<ruby>投稿<rt>とうこう</rt></ruby>しよう！" }
+					dangerouslySetInnerHTML: { __html: "<ruby>美<rt>うつく</rt></ruby>しい<ruby>入間<rt>いるま</rt></ruby>を<ruby>写真<rt>しゃしん</rt></ruby>に<ruby>撮<rt>と</rt></ruby>って<br>インスタグラムに<ruby>投稿<rt>とうこう</rt></ruby>しよう！" }
 				}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					className: "flex flex-col items-center gap-2",
