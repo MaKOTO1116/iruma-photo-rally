@@ -11855,10 +11855,10 @@
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", {
 							className: "font-black text-lg mb-2",
 							style: { color: "#3a1a8a" },
-							dangerouslySetInnerHTML: { __html: "<ruby>八重<rt>やえ</rt></ruby>の<ruby>滝<rt>たき</rt></ruby>めぐり" }
+							dangerouslySetInnerHTML: { __html: "<ruby>四季<rt>しき</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じる<ruby>入間<rt>いるま</rt></ruby>" }
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 							className: "text-sm text-gray-600 font-medium leading-relaxed",
-							dangerouslySetInnerHTML: { __html: "<ruby>島根県<rt>しまねけん</rt></ruby><ruby>雲南市<rt>うんなんし</rt></ruby><ruby>掛合町<rt>かけやちょう</rt></ruby><ruby>入間<rt>いるま</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>がる「<ruby>八重滝<rt>やえだき</rt></ruby>」は、<ruby>大小<rt>だいしょう</rt></ruby>8つの<ruby>滝<rt>たき</rt></ruby>が<ruby>連<rt>つら</rt></ruby>なる<ruby>神秘的<rt>しんぴてき</rt></ruby>なスポット。<ruby>春<rt>はる</rt></ruby>の<ruby>新緑<rt>しんりょく</rt></ruby>・<ruby>夏<rt>なつ</rt></ruby>の<ruby>涼<rt>りょう</rt></ruby>・<ruby>秋<rt>あき</rt></ruby>の<ruby>紅葉<rt>こうよう</rt></ruby>・<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>静寂<rt>せいじゃく</rt></ruby>と、<ruby>四季折々<rt>しきおりおり</rt></ruby>の<ruby>表情<rt>ひょうじょう</rt></ruby>が<ruby>楽<rt>たの</rt></ruby>しめます。" }
+							dangerouslySetInnerHTML: { __html: "<ruby>島根県<rt>しまねけん</rt></ruby><ruby>雲南市<rt>うんなんし</rt></ruby><ruby>掛合町<rt>かけやちょう</rt></ruby><ruby>入間<rt>いるま</rt></ruby>は、<ruby>渓流<rt>けいりゅう</rt></ruby>や<ruby>神社<rt>じんじゃ</rt></ruby>、のどかな<ruby>集落<rt>しゅうらく</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がる<ruby>自然豊<rt>しぜんゆた</rt></ruby>かな<ruby>地域<rt>ちいき</rt></ruby>。<ruby>春<rt>はる</rt></ruby>の<ruby>桜<rt>さくら</rt></ruby>・<ruby>夏<rt>なつ</rt></ruby>の<ruby>新緑<rt>しんりょく</rt></ruby>・<ruby>秋<rt>あき</rt></ruby>の<ruby>紅葉<rt>こうよう</rt></ruby>・<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>雪景色<rt>ゆきげしき</rt></ruby>と、<ruby>四季折々<rt>しきおりおり</rt></ruby>の<ruby>表情<rt>ひょうじょう</rt></ruby>が<ruby>楽<rt>たの</rt></ruby>しめます。" }
 						})]
 					})]
 				}),
@@ -12068,7 +12068,7 @@
 	//#endregion
 	//#region src/App.tsx
 	/**
-	* 八重滝フォトラリー 紹介ページ
+	* 入間フォトラリー 紹介ページ
 	*
 	* セクション構成:
 	*   1. Hero       - ファーストビュー（写真コラージュ＋キャッチコピー）
