@@ -11442,12 +11442,12 @@
 	var import_react = /* @__PURE__ */ __toESM(require_react(), 1);
 	var import_client = /* @__PURE__ */ __toESM(require_client(), 1);
 	var IMAGES = {
-		hero1: "https://images.unsplash.com/photo-1758095385645-5c46b68b4959?w=800&h=600&fit=crop&auto=format",
-		hero2: "https://images.unsplash.com/photo-1669630072796-9fd58a1f90bd?w=600&h=800&fit=crop&auto=format",
-		hero3: "https://images.unsplash.com/photo-1607025434171-016f24de7f9a?w=600&h=600&fit=crop&auto=format",
-		waterfall: "https://images.unsplash.com/photo-1636963332329-bab1cbd03b2b?w=800&h=600&fit=crop&auto=format",
-		village: "https://images.unsplash.com/photo-1623078788671-f168da577997?w=800&h=500&fit=crop&auto=format",
-		satoyama: "https://images.unsplash.com/photo-1699356302651-c3354b04dd28?w=800&h=500&fit=crop&auto=format"
+		hero1: "./img/hero1.jpg",
+		hero2: "./img/hero2.jpg",
+		hero3: "./img/hero3.jpg",
+		waterfall: "./img/waterfall.jpg",
+		village: "./img/village.jpg",
+		satoyama: "./img/satoyama.jpg"
 	};
 	//#endregion
 	//#region node_modules/react/cjs/react-jsx-runtime.production.js
@@ -11487,7 +11487,7 @@
 	var import_jsx_runtime = (/* @__PURE__ */ __commonJSMin(((exports, module) => {
 		module.exports = require_react_jsx_runtime_production();
 	})))();
-	/** ハッシュタグ「#八重滝フォトラリー」の強調バッジ */
+	/** ハッシュタグ「#入間フォトラリー」の強調バッジ */
 	function HashtagBadge({ size = "md" }) {
 		return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 			className: `inline-flex items-center gap-1 font-black rounded-full text-white ${size === "lg" ? "text-lg px-5 py-2" : size === "sm" ? "text-sm px-3 py-1" : "text-base px-4 py-1.5"}`,
@@ -11495,7 +11495,7 @@
 				background: "linear-gradient(135deg, #6A3DE8 0%, #3D8BFF 100%)",
 				boxShadow: "0 4px 14px rgba(106,61,232,0.35)"
 			},
-			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "#八重滝フォトラリー" })
+			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "#入間フォトラリー" })
 		});
 	}
 	//#endregion
@@ -11515,17 +11515,17 @@
 					children: [
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
 						src: IMAGES.hero1,
-						alt: "八重滝の紅葉と滝",
+						alt: "入間の神社と紅葉の山並み",
 						className: "w-full h-full object-cover"
 					}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
 						src: IMAGES.hero2,
-						alt: "清流",
+						alt: "入間の小川と桜",
 						className: "w-full h-full object-cover"
 					}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
 						src: IMAGES.hero3,
-						alt: "森の滝",
+						alt: "入間の神社と山並み",
 						className: "w-full h-full object-cover col-span-2"
 					})
 					]
@@ -11541,7 +11541,7 @@
 						border: "2px solid rgba(255,255,255,0.4)",
 						color: "white"
 					},
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "🗓" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { dangerouslySetInnerHTML: { __html: "<ruby>応募期間<rt>おうぼきかん</rt></ruby>：2026/08/01〜2027/03/31" } })]
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "🗓" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { dangerouslySetInnerHTML: { __html: "<ruby>応募期間<rt>おうぼきかん</rt></ruby>：2027/11/07〜2028/01/14" } })]
 				}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					className: "flex flex-col items-center gap-1",
@@ -11834,7 +11834,7 @@
 						children: [
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
 							src: IMAGES.waterfall,
-							alt: "八重滝の景色",
+							alt: "入間の渓流と紅葉",
 							className: "w-full h-full object-cover"
 						}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
@@ -11875,7 +11875,7 @@
 							style: { height: "200px" },
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
 								src: IMAGES.satoyama,
-								alt: "里山の風景",
+								alt: "入間の里山の自然",
 								className: "w-full h-full object-cover"
 							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 								className: "absolute inset-0",
@@ -11903,7 +11903,7 @@
 							style: { height: "200px" },
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
 								src: IMAGES.village,
-								alt: "入間の風景",
+								alt: "入間ののどかな集落",
 								className: "w-full h-full object-cover"
 							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 								className: "absolute inset-0",
@@ -12025,7 +12025,7 @@
 						children: "主催"
 					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 						className: "text-white font-black text-base",
-						children: "入間コミュニティ協議会（仮）"
+						children: "入間コミュニティ協議会✕掛合分校1年探究 入間班"
 					})]
 				}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(HashtagBadge, { size: "md" }),
@@ -12035,7 +12035,7 @@
 				}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					className: "text-white/40 text-xs font-medium space-y-1",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "© 2026 入間コミュニティ協議会（仮）" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "All rights reserved." })]
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "© 2026 入間コミュニティ協議会✕掛合分校1年探究 入間班" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "All rights reserved." })]
 				})
 				]
 			})
